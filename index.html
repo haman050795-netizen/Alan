@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Курсы арабского языка — Нальчик</title>
+<style>
+  :root{
+    --ink:#1f2a33; --accent:#b3541e; --accent-2:#1b6b4a;
+    --bg:#f6f3ee; --card:#ffffff; --muted:#6b7280;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  a{color:var(--accent);text-decoration:none}
+
+  /* header */
+  header{background:#1f2a33;color:#fff}
+  .nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:16px 0}
+  .logo{font-size:1.15rem;font-weight:700}
+  .logo span{color:#e8a45c}
+  nav a{color:#cfd6dc;margin-left:18px;font-size:.95rem}
+  nav a:hover{color:#fff}
+  .burger{display:none;background:none;border:none;color:#fff;font-size:1.6rem}
+
+  /* hero */
+  .hero{background:linear-gradient(120deg,#2b3a4a,#1f2a33 60%,#163026);color:#fff;padding:72px 0}
+  .hero h1{font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.2;max-width:640px;margin-bottom:18px}
+  .hero p{font-size:1.08rem;max-width:560px;color:#d8e0e6;margin-bottom:28px}
+  .btn{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;padding:13px 26px;font-weight:600;font-size:1rem}
+  .btn:hover{background:#a04718}
+  .btn-ghost{background:transparent;border:2px solid #e8a45c;color:#e8a45c}
+  .btn-ghost:hover{background:#e8a45c;color:#1f2a33}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+
+  /* sections */
+  section{padding:56px 0}
+  h2{font-size:clamp(1.35rem,3vw,1.9rem);margin-bottom:8px}
+  .sub{color:var(--muted);max-width:640px;margin-bottom:34px}
+
+  /* cards / grid */
+  .grid{display:grid;gap:20px}
+  .cards-3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .card{background:var(--card);border-radius:12px;padding:24px;box-shadow:0 1px 4px rgba(31,42,51,.06)}
+  .card h3{font-size:1.12rem;margin-bottom:10px}
+  .card .num{font-size:1.7rem;font-weight:800;color:var(--accent)}
+  .card ul{margin:12px 0 0 18px;font-size:.95rem;color:var(--muted)}
+  .card li{margin-bottom:6px}
+
+  /* table */
+  .table-wrap{overflow-x:auto;margin-top:8px}
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:.95rem}
+  th,td{padding:12px 14px;text-align:left;border-bottom:1px solid #e6e1da}
+  th{background:#f0ece5;font-weight:700}
+  td.price{font-weight:700;white-space:nowrap}
+
+  /* addresses */
+  .addr{display:flex;gap:16px;align-items:flex-start;background:var(--card);border-radius:10px;padding:16px 18px}
+  .addr .pin{min-width:34px;height:34px;border-radius:50%;background:var(--accent-2);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .addr h4{font-size:1rem;margin-bottom:4px}
+  .addr p{font-size:.92rem;color:var(--muted)}
+
+  /* form */
+  form{display:grid;gap:14px;max-width:560px;background:var(--card);padding:28px;border-radius:12px;box-shadow:0 1px 6px rgba(31,42,51,.08)}
+  label{font-size:.92rem;font-weight:600}
+  input,select,textarea{width:100%;padding:12px;border:1px solid #d8d2c9;border-radius:8px;font-size:1rem;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
+
+  footer{background:#1f2a33;color:#cfd6dc;padding:34px 0;margin-top:30px}
+  footer a{color:#e8a45c}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:.92rem}
+
+  @media(max-width:720px){
+    nav{display:none}
+    .burger{display:block}
+    .grid{grid-template-columns:1fr}
+    .hero{padding:48px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">Арабский<span>.</span>Нальчик</div>
+    <button class="burger" aria-label="Меню">☰</button>
+    <nav>
+      <a href="#prog">Программы</a>
+      <a href="#prices">Цены</a>
+      <a href="#addr">Где учат</a>
+      <a href="#form">Записаться</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Курсы арабского языка в Нальчике</h1>
+    <p>С нуля до разговорного уровня: грамматика, письмо, произношение и живая речь. Мини-группы, индивидуальные занятия, подготовка детей с 5 лет.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#form">Записаться на пробный урок</a>
+      <a class="btn btn-ghost" href="#prices">Смотреть цены</a>
+    </div>
+  </div>
+</section>
+
+<section id="prog">
+  <div class="wrap">
+    <h2>Что входит в обучение</h2>
+    <p class="sub">Программы собраны под реальные цели: переезд, работа, учёба, чтение Корана или просто интерес к языку и культуре.</p>
+    <div class="grid cards-3">
+      <div class="card">
+        <div class="num">01</div>
+        <h3>Базовый курс с нуля</h3>
+        <ul>
+          <li>алфавит и произношение (фусха)</li>
+          <li>артикль, местоимения, простые фразы</li>
+          <li>навыки чтения и письма справа налево</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h3>Разговорный курс</h3>
+        <ul>
+          <li>80% времени урока — живая речь</li>
+          <li>диалоги по бытовым ситуациям</li>
+          <li>занятия с носителями в мини-группах</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h3>Дети и подростки</h3>
+        <ul>
+          <li>языковая среда через видео и песни</li>
+          <li>группы 4–10 детей по возрасту</li>
+          <li>обучение с 5 лет, азам речи и диалогам</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap">
+    <h2>Ориентир по ценам</h2>
+    <p class="sub">Точную стоимость уточняйте в школе: она зависит от формата, размера группы и уровня. Ниже — порядок цен по Нальчику и онлайн.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Формат</th><th>Что это</th><th>Ориентир</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Групповые курсы</td><td>языковые школы Нальчика, уровень Starter</td><td class="price">от 3 000 ₽/мес</td></tr>
+          <tr><td>Школьные группы (старшие классы)</td><td>Starter → Upper-Intermediate</td><td class="price">от 5 200 ₽/мес</td></tr>
+          <tr><td>Детский курс (с 5 лет)</td><td>центр доп. образования, группа</td><td class="price">≈ 3 950 ₽</td></tr>
+          <tr><td>Репетитор</td><td>индивидуально, очно или онлайн</td><td class="price">от 510–570 ₽/60 мин</td></tr>
+          <tr><td>Онлайн-курс школы</td><td>мини-группы 3–5 человек</td><td class="price">от 6 100 ₽/мес</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px;font-size:.92rem;color:var(--muted)">Цены по данным открытых источников на декабрь 2026 — проверяйте перед записью.</p>
+  </div>
+</section>
+
+<section id="addr">
+  <div class="wrap">
+    <h2>Где учат арабскому в Нальчике</h2>
+    <p class="sub">25 организаций в городе; ниже — проверенные адреса из открытых каталогов. Звоните и уточняйте набор групп.</p>
+    <div class="grid" style="grid-template-columns:1fr">
+      <div class="addr"><div class="pin">1</div><div><h4>Образовательный центр «ZHAN BAKHUN»</h4><p>ул. Героя России Т.М. Тамазова, 15 · +7 (960) 422-43-44 · взрослые, дети, разговорный курс с носителями</p></div></div>
+      <div class="addr"><div class="pin">2</div><div><h4>Центр на ул. Шортанова</h4><p>ул. Шортанова, 14А · открывается в 09:00 · курсы арабского языка, отзывы родителей</p></div></div>
+      <div class="addr"><div class="pin">3</div><div><h4>Центр на ул. Идарова</h4><p>ул. Идарова, 99 · курсы иностранных языков, награда «Хорошее место 2026»</p></div></div>
+      <div class="addr"><div class="pin">4</div><div><h4>Языковые школы города</h4><p>просп. Кулиева, 18 и 12 · ул. Чернышевского, 216А · ул. Островского, 149 · ул. Кирова, 10/1 и 3А</p></div></div>
+      <div class="addr"><div class="pin">5</div><div><h4>Репетиторы (очно и дистанционно)</h4><p>1136 специалистов в Нальчике на Профи.ру · от 510 ₽/60 мин · 373 проверенных отзыва</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="form">
+  <div class="wrap">
+    <h2>Заявка на пробный урок</h2>
+    <p class="sub">Оставьте контакты — пришлём варианты школ под ваш уровень и цель.</p>
+    <form>
+      <label for="name">Имя</label>
+      <input id="name" type="text" placeholder="Как к вам обращаться">
+      <label for="phone">Телефон или Telegram</label>
+      <input id="phone" type="text" placeholder="+7 ___ ___-__-__">
+      <label for="level">Уровень</label>
+      <select id="level">
+        <option>С нуля</option>
+        <option>Базовый (знаю алфавит)</option>
+        <option>Продолжающий</option>
+        <option>Разговорный / для работы</option>
+      </select>
+      <label for="goal">Цель (необязательно)</label>
+      <textarea id="goal" rows="2" placeholder="Например: чтение Корана, переезд, ребёнок 8 лет"></textarea>
+      <button class="btn" type="submit">Отправить заявку</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 · Арабский язык — Нальчик</div>
+    <div>Собрано из открытых источников: Яндекс Карты, jsprav, spravbiz, Профи.ру, zhan-bakhun.ru, englishhere.ru</div>
+  </div>
+</footer>
+
+</body>
+</html>
